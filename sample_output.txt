@@ -1,0 +1,27 @@
+s1 = 
+s2 = Hello
+s3 = Hello
+s4 = Hello
+s2 + s5 = Hello World
+s6[0] = H
+s4 = Jello, s2 = Hello
+Enter a word: You entered: Akash
+a == b : 0
+a != b : 1
+a < b  : 1
+a > b  : 0
+a <= b : 1
+a >= b : 0
+strcpy  : Programming
+strncpy : Prog
+strcmp  : -1
+strncmp : 0
+strcat  : Prog World
+strncat : Prog WorldPro
+strrev  : orPdlroW gorP
+strupr  : ORPDLROW GORP
+strlwr  : orpdlrow gorp
+strchr  : 3
+strrchr : 10
+strstr  : 3
+strlen  : 11
